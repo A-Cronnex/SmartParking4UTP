@@ -1,0 +1,10 @@
+Trabajo,Accuracy
+Este proyecto – Regresión logística,0.9487
+Este proyecto – Random Forest,0.9612
+Este proyecto – Gradient Boosting (HGB),0.9607
+Este proyecto – Red neuronal (MLP),0.9494
+Mora et al. 2018 – SVM,≈ 0.72–0.85
+Mora et al. 2018 – VGG16 (CNN),≈ 0.90–0.97
+Amato et al. 2017 – mAlexNet (CNN),≈ 0.93–0.98
+Nurullayev y Lee 2019 – CarNet (CNN),≈ 0.94–0.98
+Grbić y Koch 2023 – ResNet34,≈ 0.92–0.99

@@ -1,0 +1,7 @@
+Control,Resultado
+Anotaciones con valores nulos,0
+Cajas fuera de la imagen,0
+Cajas de área <= 0,0
+Imágenes sin ninguna plaza anotada,26
+Archivos sin fecha legible en el nombre,0
+Imágenes duplicadas (mismo nombre),0

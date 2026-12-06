@@ -1,0 +1,7 @@
+Métrica secundaria,Resultado,Lectura
+1. Rendimiento computacional (CPU),0.47 ms por plaza (características + predicción); entrenamiento 126 s,Un estacionamiento de 100 plazas se analiza en ~0.05 s
+2. Rendimiento de memoria,Modelo 38.1 MB; pico al predecir 37 MB,Cabe en un equipo de borde con 1–2 GB de RAM
+3. Complejidad temporal,Entrenamiento ≈ O(n^1.27); predicción O(1) por plaza,Reentrenar con fotos nuevas del campus es viable en una laptop
+4. Robustez,F1 original 0.959; peor caso «Ruido / lluvia (σ=25)» 0.757,Se debe aumentar datos (fotos nocturnas/lluvia del campus) si la caída es grande
+5. Explicabilidad,Grupo más influyente: HOG (forma/bordes) (−0.158 F1 al permutarlo),"El modelo decide por la forma y el color del vehículo, no por datos personales"
++ Privacidad,"Entrada al modelo: recortes de 40×40 px, sin identidad",Placas y rostros no son legibles; cumple minimización de datos
